@@ -162,6 +162,7 @@ operational classifier does not reproduce those ML validation experiments.
 
 ### Repository Structure
 
+```text
 README.md
 requirements.txt
 classify_temperature_profiles.py
@@ -180,3 +181,4 @@ examples/
   input_template.csv
 results/
   validation_summary.json
+```
