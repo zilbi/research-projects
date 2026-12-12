@@ -103,6 +103,12 @@ In the UAE and other hot-climate regions, prolonged exposure to extreme heat is 
 
 These application contexts illustrate why heat and cold resilience are represented as separate dimensions: the same personalized profile can characterize resilience to heat, resilience to cold, and their combination under contrasting temperature conditions.
 
+## Research Presentation
+
+An overview of the research methodology, machine learning experiments, key findings and future research directions.
+
+[View Research Presentation (PDF)](materials/research-presentation.pdf)
+
 ## Scientific Article
 
 **Status: Working manuscript — currently in preparation for conference submission.**
